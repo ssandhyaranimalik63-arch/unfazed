@@ -1,0 +1,76 @@
+import mongoose from "mongoose";
+
+const subscriptionTierConfigSchema = new mongoose.Schema(
+  {
+    name: {
+      type: String,
+      required: true,
+      unique: true,
+      trim: true
+    },
+
+    price: {
+      type: Number,
+      required: true,
+      min: 0
+    },
+
+    duration: {
+      type: Number,
+      required: true,
+      min: 1
+    },
+
+    features: {
+      type: [String],
+      default: []
+    },
+
+    limits: {
+      maxClients: {
+        type: Number,
+        default: 10
+      },
+
+      maxSessions: {
+        type: Number,
+        default: 20
+      }
+    },
+
+    featureFlags: {
+      onlineBooking: {
+        type: Boolean,
+        default: false
+      },
+
+      analytics: {
+        type: Boolean,
+        default: false
+      },
+
+      chat: {
+        type: Boolean,
+        default: false
+      },
+
+      clinicalNotes: {
+        type: Boolean,
+        default: true
+      }
+    },
+
+    isActive: {
+      type: Boolean,
+      default: true
+    }
+  },
+  { timestamps: true }
+);
+
+const SubscriptionTierConfig = mongoose.model(
+  "SubscriptionTierConfig",
+  subscriptionTierConfigSchema
+);
+
+export default SubscriptionTierConfig;
