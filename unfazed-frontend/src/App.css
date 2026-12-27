@@ -1,0 +1,288 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #29334a;
+}
+
+.app {
+  min-height: 100vh;
+  background: #fbf9ff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #ffffff;
+  box-shadow: 0 2px 15px rgba(60, 50, 100, 0.06);
+}
+
+.navbar h2,
+footer h2 {
+  font-size: 28px;
+  color: #5946a8;
+  margin: 0;
+}
+
+.navbar h2 span,
+footer h2 span {
+  color: #e69ab5;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a,
+.navbar a {
+  text-decoration: none;
+  color: #55536b;
+}
+
+.nav-links a:hover {
+  color: #8065c7;
+}
+
+button {
+  border: none;
+  border-radius: 9px;
+  padding: 12px 22px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background: #8065c7;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #694eae;
+}
+
+.login-btn {
+  background: #f0ebff;
+  color: #694eae;
+  margin-right: 10px;
+}
+
+.secondary-btn {
+  background: white;
+  color: #694eae;
+  border: 1px solid #8065c7;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 90px 9%;
+  background: linear-gradient(120deg, #f1edff, #fff0f5);
+}
+
+.hero-text {
+  max-width: 620px;
+}
+
+.tagline {
+  color: #8065c7;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 20px 0;
+  color: #29334a;
+}
+
+.description {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #69677a;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.hero-card {
+  background: white;
+  padding: 45px 35px;
+  border-radius: 22px;
+  text-align: center;
+  max-width: 320px;
+  box-shadow: 0 15px 40px rgba(80, 60, 120, 0.10);
+}
+
+.heart {
+  font-size: 65px;
+  color: #df8eae;
+}
+
+.hero-card h2 {
+  color: #5946a8;
+}
+
+.hero-card p {
+  color: #777386;
+  line-height: 1.7;
+}
+
+.features {
+  text-align: center;
+  padding: 75px 8%;
+}
+
+.features h2 {
+  font-size: 34px;
+  margin-bottom: 35px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 30px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(80, 60, 120, 0.07);
+}
+
+.feature-card h3 {
+  color: #5946a8;
+}
+
+.feature-card p,
+.about p {
+  color: #777386;
+  line-height: 1.7;
+}
+
+.about {
+  text-align: center;
+  padding: 65px 20px;
+  background: #f1edff;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #29243e;
+  color: white;
+}
+
+footer h2 {
+  color: white;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(120deg, #f1edff, #fff0f5);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 38px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(80, 60, 120, 0.12);
+}
+
+.auth-card h1 {
+  color: #5946a8;
+  margin-bottom: 8px;
+}
+
+.auth-card p {
+  color: #777386;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.auth-card label {
+  color: #49445e;
+  font-weight: 600;
+}
+
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd7ec;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.auth-card form button {
+  background: #8065c7;
+  color: white;
+  margin-top: 10px;
+}
+
+.auth-card a {
+  color: #8065c7;
+}
+
+.auth-link {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 55px 7%;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    max-width: 100%;
+  }
+}
