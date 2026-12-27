@@ -11,7 +11,6 @@ Technologies Used
 - MongoDB
 - Mongoose
 - JWT Authentication
-- Razorpay Payment Gateway
 - Socket.io
 - PDFKit
 
