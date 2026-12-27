@@ -1,5 +1,5 @@
 import Notification from "../models/Notification.js";
-import Availability from "../models/Availability.js";
+import Availability from "../models/availability.js";
 import Session from "../models/session.js";
 import { canAccess } from "../services/entitlementServices.js";
 
