@@ -1,5 +1,5 @@
 import { canAccess } from "../services/entitlementServices.js";
-import Chat from "../models/Chat.js";
+import Chat from "../models/chat.js";
 import Session from "../models/session.js";
 
 // SEND MESSAGE
